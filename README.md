@@ -49,7 +49,7 @@ allure serve allure-results
 ![Report](images/allurereportreteardown.png)
 
 ### Отчет в мессенджер
-![tg](images/allurereportreteardown.png)
+![tg](images/resulttg.png)
 
 
 <!--

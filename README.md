@@ -1,4 +1,8 @@
-## Hi there 👋
+# Проект по тестированию главной страницы сайта <a target="_blank" href="https://www.gismeteo.ru/">gismeteo.ru</a>
+Привет 👋 меня зовут Артур Климов и это мой проект на курсе автоматизации тестирования на python в школе <a target="_blank" href="https://qa.guru">qa.guru</a>  
+
+## Проект реализован с использованием  
+![This is an image](/icons/Intelij_IDEA.png)![This is an image](/icons/Selenoid.png)
 
 <!--
 **Klim-812/Klim-812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

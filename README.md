@@ -51,6 +51,10 @@ allure serve allure-results
 ### Отчет в мессенджер
 ![tg](images/resulttg.png)
 
+### Отчет в Jira
+Задача в jira https://jira.qa.guru/browse/NEWAPP-43 
+![jira](images/jirareport.png) 
+
 
 <!--
 **Klim-812/Klim-812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

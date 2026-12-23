@@ -18,7 +18,38 @@
 - [x] Проверка футера
 
 ## Запуск на сервере jenkins с использованием selenoid
-<img width="1887" height="672" alt="image" src="https://github.com/user-attachments/assets/5135227e-a688-44fc-8163-06da9419a09f" />
+![Jenkins](images/jenkinsfull.png)
+_________
+### Параметризированный запуск  
+![Jenkins](images/jenkinshowtostart.png)
+
+## Локальный запуск
+Перейти в папку с тестами 
+```
+cd tests
+```
+Запустить тесты текущего проекта подробно
+```
+pytest test_gismeteo_site_home_page.py -v 
+```
+Сделать отчет в аллюр
+```
+allure serve allure-results 
+```
+
+## Статистика по прохождению:
+### Отчет Allure Testops
+![TestOps](images/alluretestopsresults.png)  
+### Ручные и автоматизированные тесты
+![TestOps](images/alluretestopswithmanual.png) 
+
+### Отчеты AllureReport
+![Report](images/allurereportgraph.png)
+### Вложения с результатами
+![Report](images/allurereportreteardown.png)
+
+### Отчет в мессенджер
+![tg](images/resulttg.png)
 
 
 <!--
